@@ -1,2 +1,2 @@
-Git Lab Demo Project
+hello.py Git Lab Demo Project
 # Updated remotely by teammate
